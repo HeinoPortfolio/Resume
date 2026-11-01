@@ -22,8 +22,8 @@
 
 ### 💻 Languages & Scripting
 > *   **Systems & Application:** C/C++, C# / .NET, Java, Python, R, JavaScript (ES6+)
-> *   **Data & Automation:** SQL (MySQL, PostgreSQL, SQLite), BASH / Shell Scripting, R Markdown
-
+> *   **Data & Automation:** SQL (MySQL, PostgreSQL, SQLite), BASH / Shell Scripting, 
+> *   **Other:** R Markdown
 ### ⚙️ Software Engineering & Architecture
 > *   **Design Frameworks:** Multi-tiered Architecture, RESTful API Design, Object-Oriented Programming (OOP)
 > *   **Modeling & Discovery:** Domain Modeling (UML), Technical Requirements Gathering, Workflow Optimization
